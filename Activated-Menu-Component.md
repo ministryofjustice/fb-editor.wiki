@@ -77,7 +77,7 @@ Default: undefined
 
 Optional: Yes
 
-Specify a particular (jQuery) node to enhance with ActivatedMenuActivator functionality. If nothing is provided a <button> element will be created and inserted directly before the targeted menu element.
+Specify a particular (jQuery) node to enhance with ActivatedMenuActivator functionality. If nothing is provided a &lt;button&gt; element will be created and inserted directly before the targeted menu element.
 
 #### Code example:
 
@@ -91,7 +91,7 @@ Type: String
 Default: undefined
 Optional: Yes
 
-when an activator has not been specified in the configuration options, a <button> is created. The _activator\_classname_ option can be used to inject a class (or classes) or your choosing to that created element.&
+when an activator has not been specified in the configuration options, a &lt;button&gt; is created. The _activator\_classname_ option can be used to inject a class (or classes) or your choosing to that created element.&
 
 #### Code example:
 
@@ -105,7 +105,7 @@ Type: String
 Default: undefined
 Optional: Yes
 
-when an activator has not been specified in the configuration options, a <button> is created. The _activator\_text_ is used to apply content to that created element.&
+when an activator has not been specified in the configuration options, a &lt;button&gt; is created. The _activator\_text_ is used to apply content to that created element.&
 
 #### Code example:
 
@@ -161,7 +161,7 @@ Type: String
 Default: null
 Optional: Yes
 
-The jQueryUI menu widget triggers selected items via a "menuselect" event attached to the initially passed <UL> node. Each decendant <LI> element has the potentional to contain one or more hyperlink (<a>) or <button> elements, depending on the markup. It can sometimes be desireable to silence the default event handlers for these decendant elements. You can try that by passing the _prevent\_default_ option.
+The jQueryUI menu widget triggers selected items via a `menuselect` event attached to the initially passed &lt;UL&gt; node. Each descendent &lt;LI&gt; element has the potential to contain one or more hyperlink (&lt;A&gt;) or &lt;BUTTON&gt; elements, depending on the markup. It can sometimes be desirable to silence the default event handlers for these descendant elements. You can try that by passing the _prevent\_default_ option.
 
 #### Code example:
 
