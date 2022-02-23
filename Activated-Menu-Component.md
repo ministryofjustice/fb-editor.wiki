@@ -10,7 +10,9 @@ Wrapper around a jQueryUI menu widget that allows more preferable interaction wi
 For information relating to the underlying jQueryUI menu component see: [https://api.jqueryui.com/menu](https://api.jqueryui.com/menu)
 
 Syntax:
-`new ActivatedMenu(jQuery wrapped UL node [, configurable options ]);`
+```
+new ActivatedMenu(jQuery wrapped UL node [, configurable options ]);
+```
 
 Usage
 -----
@@ -19,9 +21,14 @@ To add ActivatedMenu component functionality to your HTML, you simply need to cr
 
 ### Code examples
 
-`var menu = new ActivatedMenu($("ul.menu"));`  
+```
+var menu = new ActivatedMenu($("ul.menu"));
+```
   
-`var menu = new ActivatedMenu($("ul.menu"), { container_id: "special-menu-for-some-use" });`  
+```
+var menu = new ActivatedMenu($("ul.menu"), { container_id: "special-menu-for-some-use" });
+```
+
   
 
 * * *
@@ -64,23 +71,19 @@ Options
 
 ### activator
 
-Type:
+Type: jQuery node
 
-jQuery node
+Default: undefined
 
-Default:
-
-undefined
-
-Optional:
-
-Yes
+Optional: Yes
 
 Specify a particular (jQuery) node to enhance with ActivatedMenuActivator functionality. If nothing is provided a <button> element will be created and inserted directly before the targeted menu element.
 
 #### Code example:
 
-`new ActivatedMenu($("ul.menu"), { activator: $("#target-activator") });`
+```
+new ActivatedMenu($("ul.menu"), { activator: $("#target-activator") });
+```
 
 ### activator\_classname
 
@@ -92,7 +95,9 @@ when an activator has not been specified in the configuration options, a <button
 
 #### Code example:
 
-`new ActivatedMenu($("ul.menu"), { activator_classname: "menuActivator" });`
+```
+new ActivatedMenu($("ul.menu"), { activator_classname: "menuActivator" });
+```
 
 ### activator\_text
 
@@ -104,7 +109,9 @@ when an activator has not been specified in the configuration options, a <button
 
 #### Code example:
 
-`new ActivatedMenu($("ul.menu"), { activator_text: "Open menu" });`
+```
+new ActivatedMenu($("ul.menu"), { activator_text: "Open menu" });
+```
 
 ### container\_id
 
@@ -116,7 +123,9 @@ As part of the Activated Menu creation process and resulting component compositi
 
 #### Code example:
 
-`new ActivatedMenu($("ul.menu"), { container_id: "menu-container" });`
+```
+new ActivatedMenu($("ul.menu"), { container_id: "menu-container" });
+```
 
 ### connected\_secondary\_menu
 
@@ -128,7 +137,9 @@ In some circumstances, it may become necessary to link two entirely separate men
 
 #### Code example:
 
-`new ActivatedMenu($("ul.menu"), { connected_secondary_menu: instanceOfAnotherActivatedMenu });`
+```
+new ActivatedMenu($("ul.menu"), { connected_secondary_menu: instanceOfAnotherActivatedMenu });
+```
 
 ### container\_classname
 
@@ -140,7 +151,9 @@ As part of the Activated Menu creation process and resulting component compositi
 
 #### Code example:
 
-`new ActivatedMenu($("ul.menu"), { container_classname: "special-activated-menu" });`
+```
+new ActivatedMenu($("ul.menu"), { container_classname: "special-activated-menu" });
+```
 
 ### prevent\_default
 
@@ -152,7 +165,9 @@ The jQueryUI menu widget triggers selected items via a "menuselect" event attach
 
 #### Code example:
 
-`new ActivatedMenu($("ul.menu"), { prevent_default: true });`
+```
+new ActivatedMenu($("ul.menu"), { prevent_default: true });
+```
 
 ### selection\_event
 
@@ -164,16 +179,28 @@ Inside the _menuselect_ event listener already in place on the initial <UL> elem
 
 #### Code example:
 
-`new ActivatedMenu($("ul.menu"), { selection_event: "label-to-identify-menu-selection-event" }); $(document).on("label-to-identify-menu-selection-event", function(data) { console.log("The menu with a selecion was: ", data.menu); });`
+```
+new ActivatedMenu($("ul.menu"), { 
+  selection_event: "label-to-identify-menu-selection-event"
+});
+
+$(document).on("label-to-identify-menu-selection-event", function(data) {
+  console.log("The menu with a selecion was: ", data.menu);
+});
+```
 
 #### Event data available
 
 When the passed selection event is triggered, the ActivatedMenu functionality also makes available certain data that relates to the menu item being selected. Data takes this form:
 
-`{ activator: <the item that was clicked>,
-   menu: <the original UL element>,
-   component: <the actual ActivatedMenu instance>,
-   original: {
-     element: event.target, // Browser event element
-     event: e // Browser event object
-  }`
+```
+{ 
+  activator: <the item that was clicked>,
+  menu: <the original UL element>,
+  component: <the actual ActivatedMenu instance>,
+  original: {
+    element: event.target, // Browser event element
+    event: e // Browser event object
+  }
+}
+```
