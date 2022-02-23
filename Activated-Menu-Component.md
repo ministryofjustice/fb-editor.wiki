@@ -195,9 +195,9 @@ When the passed selection event is triggered, the ActivatedMenu functionality al
 
 ```
 { 
-  activator: &lt;the item that was clicked&gt;,
-  menu: &lt;the original UL element&gt;,
-  component: &lt;the actual ActivatedMenu instance&gt;,
+  activator: <the item that was clicked>,
+  menu: <the original UL element>,
+  component: <the actual ActivatedMenu instance>,
   original: {
     element: event.target, // Browser event element
     event: e // Browser event object
