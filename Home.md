@@ -7,7 +7,7 @@ Welcome to the fb-editor wiki!
   * JavaScript
     * Setup
     * Components
-    * ActivatedMenu
+      * ActivatedMenu
     * Classes
   * Templates (.html.erb)
 
