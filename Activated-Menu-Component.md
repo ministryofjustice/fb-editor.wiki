@@ -77,7 +77,7 @@ Default: undefined
 
 Optional: Yes
 
-Specify a particular (jQuery) node to enhance with ActivatedMenuActivator functionality. If nothing is provided a &lt;button&gt; element will be created and inserted directly before the targeted menu element.
+Specify a particular (jQuery) node to enhance with ActivatedMenuActivator functionality. If nothing is provided a &lt;BUTTON&gt; element will be created and inserted directly before the targeted menu element.
 
 #### Code example:
 
@@ -91,7 +91,7 @@ Type: String
 Default: undefined
 Optional: Yes
 
-when an activator has not been specified in the configuration options, a &lt;button&gt; is created. The _activator\_classname_ option can be used to inject a class (or classes) or your choosing to that created element.&
+when an activator has not been specified in the configuration options, a &lt;BUTTON&gt; is created. The _activator\_classname_ option can be used to inject a class (or classes) or your choosing to that created element.&
 
 #### Code example:
 
@@ -105,7 +105,7 @@ Type: String
 Default: undefined
 Optional: Yes
 
-when an activator has not been specified in the configuration options, a &lt;button&gt; is created. The _activator\_text_ is used to apply content to that created element.&
+when an activator has not been specified in the configuration options, a &lt;BUTTON&gt; is created. The _activator\_text_ is used to apply content to that created element.&
 
 #### Code example:
 
@@ -161,7 +161,7 @@ Type: String
 Default: null
 Optional: Yes
 
-The jQueryUI menu widget triggers selected items via a `menuselect` event attached to the initially passed &lt;UL&gt; node. Each descendent &lt;LI&gt; element has the potential to contain one or more hyperlink (&lt;A&gt;) or &lt;BUTTON&gt; elements, depending on the markup. It can sometimes be desirable to silence the default event handlers for these descendant elements. You can try that by passing the _prevent\_default_ option.
+The jQueryUI menu widget triggers selected items via a `menuselect` event attached to the initially passed &lt;UL&gt; node. Each descendant &lt;LI&gt; element has the potential to contain one or more hyperlink (&lt;A&gt;) or &lt;BUTTON&gt; elements, depending on the markup. It can sometimes be desirable to silence the default event handlers for these descendant elements. You can try that by passing the _prevent\_default_ option.
 
 #### Code example:
 
@@ -175,7 +175,7 @@ Type: String
 Default: undefined
 Optional: Yes
 
-Inside the _menuselect_ event listener already in place on the initial <UL> element, the ActivatedMenu component will trigger a selection event on attached to the _$(document)_ element. This can allow for other separate areas of functionality to listen for such events and act according to their own design without the ActivatedMenu needing to know about them, or them needing to be part of the inner working for any such ActivatedMenu. You simply pass an event label and setup a separate listener, wherever you need it.
+Inside the _menuselect_ event listener already in place on the initial &lt;UL&gt; element, the ActivatedMenu component will trigger a selection event on attached to the _$(document)_ element. This can allow for other separate areas of functionality to listen for such events and act according to their own design without the ActivatedMenu needing to know about them, or them needing to be part of the inner working for any such ActivatedMenu. You simply pass an event label and setup a separate listener, wherever you need it.
 
 #### Code example:
 
@@ -195,9 +195,9 @@ When the passed selection event is triggered, the ActivatedMenu functionality al
 
 ```
 { 
-  activator: <the item that was clicked>,
-  menu: <the original UL element>,
-  component: <the actual ActivatedMenu instance>,
+  activator: &lt;the item that was clicked&gt;,
+  menu: &lt;the original UL element&gt;,
+  component: &lt;the actual ActivatedMenu instance&gt;,
   original: {
     element: event.target, // Browser event element
     event: e // Browser event object
