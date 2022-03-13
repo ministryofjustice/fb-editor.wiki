@@ -1,9 +1,3 @@
-# Activated Menu Component
-
-Category: [Editor](../../editor.html) | [JavaScript](../javascript.html) | [Components](../javascript.html#components)
-
-* * *
-
 Wrapper around a [jQueryUI menu widget](https://jqueryui.com/menu/) that allows more preferable interaction without having to write the core widget code from scratch (reason for basing on a widget).
 
 ```
